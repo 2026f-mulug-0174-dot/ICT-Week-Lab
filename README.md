@@ -1,1 +1,8 @@
 # ICT-Week-Lab
+# About Me
+
+Hi! My name is Aiza. I am a first-semester student studying BS Cyber Security.
+
+## What I’m Learning
+
+I’m learning Information and Communication Technology and how to use GitHub.
